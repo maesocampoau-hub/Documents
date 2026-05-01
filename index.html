@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denica Ocampo - Portfolio</title>
+    <meta name="description" content="Denica Ocampo - Full Stack Developer">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #0d1117 0%, #21262d 100%);
+        }
+
+        .my-container {
+            text-align: center;
+            background: #161b22;
+            padding: 60px 30px;
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+            border: 1px solid #30363d;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(45deg, #58a6ff, #f0f6fc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            color: #8b949e;
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+        }
+
+        .buttons-container {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .my-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px 32px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            backdrop-filter: blur(10px);
+        }
+
+        /* GitHub Button */
+        .github-btn {
+            color: #58a6ff;
+            background: rgba(88, 166, 255, 0.1);
+            border: 2px solid #58a6ff;
+        }
+
+        .github-btn:hover {
+            background: rgba(88, 166, 255, 0.2);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(88, 166, 255, 0.3);
+        }
+
+        /* Canva PDF Button */
+        .pdf-btn {
+            color: #ea4c89;
+            background: rgba(234, 76, 137, 0.1);
+            border: 2px solid #ea4c89;
+        }
+
+        .pdf-btn:hover {
+            background: rgba(234, 76, 137, 0.2);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(234, 76, 137, 0.3);
+        }
+
+        .my-btn:active {
+            transform: translateY(-1px);
+        }
+
+        .icon {
+            font-size: 1.3em;
+        }
+
+        @media (max-width: 480px) {
+            .my-container {
+                margin: 20px;
+                padding: 40px 20px;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            .buttons-container {
+                gap: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="my-container">
+        <h1>Denica Ocampo</h1>
+        <p class="subtitle">Full Stack Developer</p>
+        
+        <div class="buttons-container">
+            <!-- GitHub Portfolio -->
+            <a href="https://maesocampoau-hub.github.io" 
+               class="my-btn github-btn" 
+               target="_blank" 
+               rel="noopener noreferrer">
+                <span class="icon">👨‍💻</span>
+                View My GitHub Portfolio
+            </a>
+            
+            <!-- Canva PDF Portfolio -->
+            <a href="https://canva.link/ndh5oxqvtky75ke" 
+               class="my-btn pdf-btn" 
+               target="_blank" 
+               rel="noopener noreferrer">
+                <span class="icon">📄</span>
+                View PDF Portfolio
+            </a>
+        </div>
+    </div>
+</body>
+</html>
